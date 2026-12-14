@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "All twelve displayed inputs are positive and the test includes the entire list. The residue requirement excludes anchor three and zero-index coincidences in the lower-member model.",
+      "clause": "listed-values",
+      "conclusion": "Membership in the fixed list identifies the numerical side of the proposed equivalence.",
+      "definitions": "The frozen list is the exact twelve-element data row and its numeral order is preserved in the Lean list.",
+      "dependencies": "Mathlib natural primality, natural arithmetic and finite list membership provide the underlying notions in the elaborated candidate.",
+      "hypotheses": "A valid witness forces a positive index and primes for both twin members. The exception predicate additionally requires a prime input of residue one modulo six.",
+      "nonvacuity": "The twelve data values are known exceptions by a separate finite computation. The unbounded assertion additionally requires coverage of every other input.",
+      "quantifiers": "The outer binder ranges over every natural input, with the positive index and twin primes existentially quantified inside the representation predicate.",
+      "scope_and_credit": "The corrected OEIS reference locates the predicate and data on lines two and three. The unbounded assertion is credited to the separate fixed Open Math Agents statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All twelve displayed inputs are positive and the test includes the entire list. The residue requirement excludes anchor three and zero-index coincidences in the lower-member model.",
+      "clause": "definition",
+      "conclusion": "The unbounded set equality requires both membership directions for every natural input. The range has no cutoff and the twelve listed values are fixed.",
+      "definitions": "The sum uses the lower twin prime itself as the anchor. Its successor by two must also be prime.",
+      "dependencies": "Mathlib natural primality, natural arithmetic and finite list membership provide the underlying notions in the elaborated candidate.",
+      "hypotheses": "The index is positive and the input must be prime with remainder one modulo six to qualify as an exception.",
+      "nonvacuity": "The twelve data values are known exceptions by a separate finite computation. The unbounded assertion additionally requires coverage of every other input.",
+      "quantifiers": "The outer binder ranges over every natural input, with the positive index and twin primes existentially quantified inside the representation predicate.",
+      "scope_and_credit": "The corrected OEIS reference locates the predicate and data on lines two and three. The unbounded assertion is credited to the separate fixed Open Math Agents statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All twelve displayed inputs are positive and the test includes the entire list. The residue requirement excludes anchor three and zero-index coincidences in the lower-member model.",
+      "clause": "completeness",
+      "conclusion": "The unbounded set equality requires both membership directions for every natural input. The range has no cutoff and the twelve listed values are fixed.",
+      "definitions": "The twin witness uses two natural primes separated by two. The triangular term appears doubled as the product of the positive index and its successor.",
+      "dependencies": "Mathlib natural primality, natural arithmetic and finite list membership provide the underlying notions in the elaborated candidate.",
+      "hypotheses": "A valid witness forces a positive index and primes for both twin members. The exception predicate additionally requires a prime input of residue one modulo six.",
+      "nonvacuity": "The twelve data values are known exceptions by a separate finite computation. The unbounded assertion additionally requires coverage of every other input.",
+      "quantifiers": "The outer binder ranges over every natural input, with the positive index and twin primes existentially quantified inside the representation predicate.",
+      "scope_and_credit": "The corrected OEIS reference locates the predicate and data on lines two and three. The unbounded assertion is credited to the separate fixed Open Math Agents statement.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "be158197946ff6e2143abb6167fd71ee020feaf846a2f81abf9afde1e13aa5b0",
+  "repository": "lean4human/L4H-20261214-054258-2ADC-CompleteListOfLowerTwinPrimeRepresentationExceptions",
+  "reviewer_operation": "site-review-GJMOv-j6IW8W79EHsYU7ejo9KOL0o7948_B8RNvpXiU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The external Lean source gives an unbounded equality between its exception set and the twelve displayed natural numbers. Converting its natural remainder witness into a sum yields exactly the candidate predicate, and the pointwise equivalence is the same set equality.",
+  "source_digest": "ee6758907c418edd7102a0c0f7235a7e708282471dd62e1208530ace0e784b95",
+  "target_id": "proposition"
+}

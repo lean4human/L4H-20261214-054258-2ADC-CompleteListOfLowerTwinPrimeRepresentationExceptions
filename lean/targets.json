@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "bfb0f79b0585ea885bab2fcd0479105f641b333a9477ef3c742e301834d5d26f",
-      "source": {
-        "revision": "b420583d028f00c3b8186b4ac55df58b3358a84a",
-        "path": "README.md",
-        "sha256": "ee6758907c418edd7102a0c0f7235a7e708282471dd62e1208530ace0e784b95",
-        "authors": [
-          "Open Math Agents",
-          "Serhat Güven"
-        ],
-        "locator": "OEIS name and data, lines 2 and 3, for the externally stated unbounded extension",
-        "prior_credit": "Serhat Güven supplied the finite list and exception predicate. Left to Solve states the explicit unbounded extension."
-      },
       "reading": {
         "en": {
           "statement": "Are the primes $p$ congruent to $1$ modulo $6$ that have no lower-member representation exactly $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$?",
@@ -36,7 +23,44 @@
           "title": "较小孪生素数表示例外清单的无界完整性",
           "value": "该猜想询问有限的已知例外清单是否穷尽这个无界的素数同余类。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The lowest prime in the domain is seven. The source uses only positive indices. The list has twelve elements.",
+        "correspondence": {
+          "conclusion": "Are the primes $p$ congruent to $1$ modulo $6$ that have no lower-member representation exactly $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$?",
+          "correspondence": "The pinned statement asks for the same equality of the exception set and the fixed list over all natural numbers. Its square-root bound follows from positivity of the smaller twin prime in an exact representation. The arithmetic definition and list are supplied by the fixed OEIS entry. The finite conjecture has its own point.",
+          "definitions": "The pair consists of a prime q and the prime q plus two. The positive integer k indexes twice a triangular number.",
+          "hypotheses": "A lower-member representation has positive $k$ and primes $q$ and $q+2$, with $p=k(k+1)+q$.",
+          "reviewer": "site-review-GJMOv-j6IW8W79EHsYU7ejo9KOL0o7948_B8RNvpXiU",
+          "scope": "OEIS name and data, lines 2 and 3, for the externally stated unbounded extension. Exact unbounded assertion in External statement, Open Math Agents, main, lines 28 through 31.",
+          "source_statement": "theorem main :\n    {p : ℕ | IsException p} =\n      ({739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807} :\n        Set ℕ) := by"
+        },
+        "dependencies": "Mathlib natural number primality and Lean lists.",
+        "domains": "Natural numbers with primality in Mathlib.",
+        "evidence": {
+          "audit_sha256": "1bcfd18fded151f6977dc9dac92d100ad5104e1d4a9d12160df1faee9c1dd63e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "be158197946ff6e2143abb6167fd71ee020feaf846a2f81abf9afde1e13aa5b0"
+        },
+        "nonvacuity": "The listed value 739 is prime and is congruent to 1 modulo 6. It has the larger-member witness recorded in the source.",
+        "preparer": "site-publication-b420583d028f00c3b8186b4ac55df58b3358a84a",
+        "reviewer": "site-review-GJMOv-j6IW8W79EHsYU7ejo9KOL0o7948_B8RNvpXiU",
+        "source_sha256": "ee6758907c418edd7102a0c0f7235a7e708282471dd62e1208530ace0e784b95",
+        "target_digest": "bfb0f79b0585ea885bab2fcd0479105f641b333a9477ef3c742e301834d5d26f"
+      },
+      "source": {
+        "authors": [
+          "Open Math Agents",
+          "Serhat Güven"
+        ],
+        "locator": "OEIS name and data, lines 2 and 3, for the externally stated unbounded extension",
+        "path": "README.md",
+        "prior_credit": "Serhat Güven supplied the finite list and exception predicate. Left to Solve states the explicit unbounded extension.",
+        "revision": "b420583d028f00c3b8186b4ac55df58b3358a84a",
+        "sha256": "ee6758907c418edd7102a0c0f7235a7e708282471dd62e1208530ace0e784b95"
+      },
+      "state": "ready",
+      "target_digest": "bfb0f79b0585ea885bab2fcd0479105f641b333a9477ef3c742e301834d5d26f"
     }
   }
 }

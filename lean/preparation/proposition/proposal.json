@@ -1,0 +1,88 @@
+{
+  "clauses": [
+    {
+      "excerpt": "739,907,1579,2851,3607,4153,6073,7789,10663,12637,18451,46807",
+      "id": "listed-values",
+      "lean_fragment": "def listedLowerTwinExceptions : List Nat :=\n  [739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Primes p congruent to 1 (mod 6) that cannot be written as k*(k+1) + q, where k is a positive integer and q is the smaller member of a twin prime pair.",
+      "id": "definition",
+      "lean_fragment": "def lowerTwinTriangularRepresentation (p : Nat) : Prop :=\n  ∃ k q : Nat, 1 ≤ k ∧ Nat.Prime q ∧ Nat.Prime (q + 2) ∧ p = k * (k + 1) + q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "theorem main :\n    {p : ℕ | IsException p} =\n      ({739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807} :\n        Set ℕ) := by",
+      "id": "completeness",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ p : Nat, (Nat.Prime p ∧ p % 6 = 1 ∧ ¬ lowerTwinTriangularRepresentation p) ↔\n    p ∈ listedLowerTwinExceptions",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-b420583d028f00c3b8186b4ac55df58b3358a84a",
+  "reading": {
+    "en": {
+      "contribution": "The conjecture asks whether the verified finite exception list exhausts an unbounded prime class.",
+      "credit": "Serhat Güven supplied the finite list and exception predicate. Left to Solve states the explicit unbounded extension.",
+      "motivation": "The conjecture asks whether the verified finite exception list exhausts an unbounded prime class.",
+      "statement": "Are the primes $p$ congruent to $1$ modulo $6$ that have no lower-member representation exactly $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$?",
+      "title": "Unbounded completeness of the lower twin prime exception list"
+    },
+    "zh": {
+      "contribution": "该猜想询问有限的已知例外清单是否穷尽这个无界的素数同余类。",
+      "credit": "Serhat Güven 给出有限清单和例外定义。Left to Solve 给出明确的无界扩展。",
+      "motivation": "该猜想询问有限的已知例外清单是否穷尽这个无界的素数同余类。",
+      "statement": "模 $6$ 余 $1$ 且没有较小成员表示的素数 $p$ 是否恰为 $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$？",
+      "title": "较小孪生素数表示例外清单的无界完整性"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-054258-2ADC-CompleteListOfLowerTwinPrimeRepresentationExceptions",
+  "review_scope": {
+    "boundary_cases": "The lowest prime in the domain is seven. The source uses only positive indices. The list has twelve elements.",
+    "correspondence": {
+      "conclusion": "Are the primes $p$ congruent to $1$ modulo $6$ that have no lower-member representation exactly $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$?",
+      "correspondence": "The pinned statement asks for the same equality of the exception set and the fixed list over all natural numbers. Its square-root bound follows from positivity of the smaller twin prime in an exact representation. The arithmetic definition and list are supplied by the fixed OEIS entry. The finite conjecture has its own point.",
+      "definitions": "The pair consists of a prime q and the prime q plus two. The positive integer k indexes twice a triangular number.",
+      "hypotheses": "A lower-member representation has positive $k$ and primes $q$ and $q+2$, with $p=k(k+1)+q$.",
+      "reviewer": "site-review-GJMOv-j6IW8W79EHsYU7ejo9KOL0o7948_B8RNvpXiU",
+      "scope": "OEIS name and data, lines 2 and 3, for the externally stated unbounded extension. Exact unbounded assertion in External statement, Open Math Agents, main, lines 28 through 31.",
+      "source_statement": "theorem main :\n    {p : ℕ | IsException p} =\n      ({739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807} :\n        Set ℕ) := by"
+    },
+    "dependencies": "Mathlib natural number primality and Lean lists.",
+    "domains": "Natural numbers with primality in Mathlib.",
+    "nonvacuity": "The listed value 739 is prime and is congruent to 1 modulo 6. It has the larger-member witness recorded in the source.",
+    "preparer": "site-publication-b420583d028f00c3b8186b4ac55df58b3358a84a",
+    "reviewer": "site-review-GJMOv-j6IW8W79EHsYU7ejo9KOL0o7948_B8RNvpXiU",
+    "source_sha256": "ee6758907c418edd7102a0c0f7235a7e708282471dd62e1208530ace0e784b95",
+    "target_digest": "bfb0f79b0585ea885bab2fcd0479105f641b333a9477ef3c742e301834d5d26f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Open Math Agents",
+      "Serhat Güven"
+    ],
+    "locator": "OEIS name and data, lines 2 and 3, for the externally stated unbounded extension",
+    "path": "README.md",
+    "prior_credit": "Serhat Güven supplied the finite list and exception predicate. Left to Solve states the explicit unbounded extension.",
+    "revision": "b420583d028f00c3b8186b4ac55df58b3358a84a",
+    "sha256": "ee6758907c418edd7102a0c0f7235a7e708282471dd62e1208530ace0e784b95"
+  },
+  "source_digest": "ee6758907c418edd7102a0c0f7235a7e708282471dd62e1208530ace0e784b95",
+  "sources": {
+    "README.md": {
+      "sha256": "ee6758907c418edd7102a0c0f7235a7e708282471dd62e1208530ace0e784b95"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef lowerTwinTriangularRepresentation (p : Nat) : Prop :=\n  ∃ k q : Nat, 1 ≤ k ∧ Nat.Prime q ∧ Nat.Prime (q + 2) ∧ p = k * (k + 1) + q\n\ndef listedLowerTwinExceptions : List Nat :=\n  [739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807]\n\ndef wishpool_target_prop : Prop :=\n  ∀ p : Nat, (Nat.Prime p ∧ p % 6 = 1 ∧ ¬ lowerTwinTriangularRepresentation p) ↔\n    p ∈ listedLowerTwinExceptions\n",
+    "state": "preparing",
+    "target_digest": "bfb0f79b0585ea885bab2fcd0479105f641b333a9477ef3c742e301834d5d26f"
+  },
+  "target_id": "proposition"
+}
