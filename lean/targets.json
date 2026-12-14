@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-054258-2ADC-CompleteListOfLowerTwinPrimeRepresentationExceptions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bfb0f79b0585ea885bab2fcd0479105f641b333a9477ef3c742e301834d5d26f",
+      "source": {
+        "revision": "b420583d028f00c3b8186b4ac55df58b3358a84a",
+        "path": "README.md",
+        "sha256": "ee6758907c418edd7102a0c0f7235a7e708282471dd62e1208530ace0e784b95",
+        "authors": [
+          "Open Math Agents",
+          "Serhat Güven"
+        ],
+        "locator": "OEIS name and data, lines 2 and 3, for the externally stated unbounded extension",
+        "prior_credit": "Serhat Güven supplied the finite list and exception predicate. Left to Solve states the explicit unbounded extension."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are the primes $p$ congruent to $1$ modulo $6$ that have no lower-member representation exactly $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$?",
+          "title": "Unbounded completeness of the lower twin prime exception list",
+          "value": "The conjecture asks whether the verified finite exception list exhausts an unbounded prime class."
+        },
+        "zh": {
+          "statement": "模 $6$ 余 $1$ 且没有较小成员表示的素数 $p$ 是否恰为 $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$？",
+          "title": "较小孪生素数表示例外清单的无界完整性",
+          "value": "该猜想询问有限的已知例外清单是否穷尽这个无界的素数同余类。"
+        }
+      }
+    }
+  }
 }
